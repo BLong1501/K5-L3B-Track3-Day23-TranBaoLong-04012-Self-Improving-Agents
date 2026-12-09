@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "hypothesis": "system_prompt.md của v0 chưa nêu quy tắc kiểm tra biên cho hai nhóm chunk và moving_average (trong khi paginate trả danh sách rỗng khi đầu vào rỗng), nên v0 chỉ sửa qua visible test mà bỏ sót việc từ chối đầu vào rỗng hoặc size/window không hợp lệ trên dev.",
+  "lesson": "For chunk functions, preserve the trailing partial batch and raise ValueError on empty input or nonpositive size. For moving_average functions, raise ValueError when window is nonpositive, exceeds the input length, or the input is empty.",
+  "predicted_delta_pp": 15,
+  "predicted_token_change_pct": 8,
+  "target_cluster": "chunk:edge_empty"
 }
