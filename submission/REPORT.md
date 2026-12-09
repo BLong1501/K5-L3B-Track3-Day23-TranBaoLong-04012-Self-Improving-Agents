@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chốt trước khi tạo ứng viên theo chuẩn PREREG: yêu cầu min_net_gain >= 4 (+10 pp trên 40 cặp val) để vượt nhiễu nhỏ; giới hạn max_broken <= 2 và max_protected_broken = 0, max_critical = 0 nhằm ngăn hồi quy các tác vụ trọng yếu; max_token_increase_pct <= 20% tránh nhồi prompt; báo cáo p-value McNemar và CI 90% (alpha = 0.10, require_significance = false) vì cỡ mẫu n = 40 còn nhỏ; smoke_required = 3 đảm bảo bản đích chạy ổn định trước khi đổi ACTIVE. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
